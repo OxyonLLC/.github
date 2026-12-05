@@ -35,7 +35,7 @@ Oxyon LLC builds open tools for **XL1**, XYO Network's blockchain, that make cla
 
 Our official channels are **oxyon.io**, **support@oxyon.io**, **[@OxyOn_io](https://x.com/OxyOn_io)** on X and this GitHub organization. Every other official link is listed on [oxyon.io](https://oxyon.io). If a site, app, account or token claims to be Oxyon and isn't linked from there, it isn't us. Oxyon will never ask for your seed phrase or private keys.
 
-**Security:** report vulnerabilities privately to support@oxyon.io; see our [security policy](https://github.com/OxyonLLC/.github/blob/main/SECURITY.md).
+**Security:** report vulnerabilities privately to security@oxyon.io or with GitHub's private vulnerability reporting; see our [security policy](https://github.com/OxyonLLC/.github/blob/main/SECURITY.md).
 
 **Community:** [the UnOfficial XYO Discord](https://discord.gg/t5SZ7JDknR) · [the WinLEW Discord](https://discord.gg/PSCrBzqdbE)
 

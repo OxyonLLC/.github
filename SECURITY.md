@@ -6,7 +6,7 @@ This policy covers every Oxyon LLC repository that has no security policy of its
 
 Please report security problems **privately**:
 
-- Email **support@oxyon.io** with "Security" in the subject line, or
+- Email **security@oxyon.io** (also listed in https://oxyon.io/.well-known/security.txt), or
 - use GitHub's **Report a vulnerability** button on the repository's Security tab, where it is enabled.
 
 Please don't open a public issue, pull request or Discord post for a security problem.
