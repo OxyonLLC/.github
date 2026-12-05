@@ -1,0 +1,30 @@
+name: Bug report
+description: Something doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Never paste seed phrases, private keys, tokens or passwords. Oxyon will never ask for them."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version, device or URL
+      placeholder: "e.g. dashboard 2.6.1, Raspberry Pi 3 B+, oxyon.io/xl1/"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots (optional)
+      description: Remove addresses or details you'd rather keep private.
