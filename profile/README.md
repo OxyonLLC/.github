@@ -18,7 +18,7 @@ Oxyon LLC builds open tools for **XL1**, XYO Network's blockchain, that make cla
 |---|---|
 | **[XL1 Explorer](https://oxyon.io/xl1/)** | Watch XL1 live: blocks, transactions, any address, producers and observed health, plus a free [API](https://oxyon.io/docs/developers/api-v1/). |
 | **[Oxyon Wallet](https://oxyon.io/products/oxyon-wallet)** | Self-custody for XL1, EVM chains and Solana. On [Google Play](https://play.google.com/store/apps/details?id=io.oxyon.wallet), in Chrome and on the [web](https://wallet.oxyon.io/). |
-| **[XL1 OxyoNode](https://github.com/OxyonLLC/xl1-oxyonode)** | Turn a Raspberry Pi 3 B+ into an XL1 block producer, with a live dashboard, alerts and a 3.5" touch display. |
+| **[OxyBlock](https://github.com/OxyonLLC/xl1-OxyBlock)** | Turn a Raspberry Pi 3 B+ into an XL1 block producer, with a live dashboard, alerts and a 3.5" touch display. |
 | **[Evidence Explorer](https://oxyon.io/evidence/)** | Oxyon's evidence records, re-checked in your browser. |
 | **[GeoHackers](https://oxyon.io/docs/geohackers/)** | A Discord bot for XL1 communities: wallet verification, a faucet and on-chain proofs. |
 
@@ -26,7 +26,7 @@ Oxyon LLC builds open tools for **XL1**, XYO Network's blockchain, that make cla
 
 | Repository | What's in it |
 |---|---|
-| [**xl1-oxyonode**](https://github.com/OxyonLLC/xl1-oxyonode) | The Raspberry Pi producer kit: install scripts, dashboard, alerts and touch display. |
+| [**xl1-OxyBlock**](https://github.com/OxyonLLC/xl1-OxyBlock) | The Raspberry Pi producer kit: install scripts, dashboard, alerts and touch display. |
 | [**oxyon-verify-mcp**](https://github.com/OxyonLLC/oxyon-verify-mcp) | A verify-only MCP server: check GeoProof evidence offline. No keys, no signing, no network. |
 | [**Oxyon-App**](https://github.com/OxyonLLC/Oxyon-App) | Oxyon for Android, the company hub app. |
 | [**mole-guard**](https://github.com/OxyonLLC/mole-guard) | WinLEW: the site, backend, Discord bots and Android app behind [winlew.co](https://winlew.co). |
